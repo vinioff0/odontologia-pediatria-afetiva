@@ -14,6 +14,12 @@ Site institucional estático (HTML, CSS e JavaScript puros). Não tem build nem 
 3. Framework Preset: **Other**. Build Command e Output Directory: vazios.
 4. **Deploy**.
 
+## Ao mudar CSS ou JS (importante)
+No `index.html`, troque o número `?v=20261129c` dos quatro arquivos (`sites-incriveis.css`, `site.css`,
+`sites-incriveis.js`, `site.js`) por um novo, por exemplo `?v=20261205a`. Isso obriga o navegador de quem
+já visitou o site a baixar o CSS novo. Sem isso, o HTML novo pode aparecer com o CSS antigo e os ícones
+ficam desproporcionais. O `vercel.json` também impede que CSS e JS fiquem guardados no cache.
+
 ## Se o site ganhar domínio próprio
 Troque `https://odontologiaafetiva.vercel.app` pelo novo endereço em: `index.html` (canonical, og:url, og:image e dados estruturados), `robots.txt` e `sitemap.xml`.
 

@@ -29,8 +29,9 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@1,9..144,400&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
 
   <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/menina-laser-800.webp 800w, assets/img/menina-laser-1600.webp 1087w" imagesizes="100vw" fetchpriority="high">
-  <link rel="stylesheet" href="assets/sites-incriveis.css">
-  <link rel="stylesheet" href="assets/site.css">
+  <!-- ?v= muda a cada versão publicada: obriga o navegador a baixar o CSS que combina com este HTML -->
+  <link rel="stylesheet" href="assets/sites-incriveis.css?v=20261129c">
+  <link rel="stylesheet" href="assets/site.css?v=20261129c">
 
   <script type="application/ld+json">
   {
@@ -94,7 +95,7 @@
     <div class="topo-in">
       <a class="marca" href="#inicio" aria-label="Odontopediatria Afetiva Palhoça, início">
         <!-- Marca provisória. Substitua pelo logotipo oficial quando disponível. -->
-        <svg class="marca-simbolo" aria-hidden="true"><use href="#i-logo"/></svg>
+        <svg width="44" height="44" class="marca-simbolo" aria-hidden="true"><use href="#i-logo"/></svg>
         <span class="marca-texto"><strong>Odontopediatria Afetiva</strong><small>Palhoça · SC</small></span>
       </a>
       <nav class="nav" aria-label="Principal">
@@ -106,16 +107,16 @@
         <a href="#contato">Contato</a>
       </nav>
       <a class="botao botao-roxo botao-p magnetico topo-cta" href="#agendar">
-        <svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Agendar</span>
+        <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Agendar</span>
       </a>
       <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-movel" aria-label="Abrir menu">
-        <svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
       </button>
     </div>
   </header>
 
   <div class="menu-movel" id="menu-movel" hidden>
-    <button class="menu-fechar" type="button" aria-label="Fechar menu"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    <button class="menu-fechar" type="button" aria-label="Fechar menu"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
     <nav aria-label="Menu">
       <a href="#clinica">A clínica</a>
       <a href="#cuidados">Cuidados</a>
@@ -124,8 +125,8 @@
       <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a class="botao botao-roxo" href="#agendar"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Agendar uma consulta</span></a>
-    <svg class="menu-deco" aria-hidden="true"><use href="#i-estrela"/></svg>
+    <a class="botao botao-roxo" href="#agendar"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Agendar uma consulta</span></a>
+    <svg width="48" height="48" class="menu-deco" aria-hidden="true"><use href="#i-estrela"/></svg>
   </div>
 
   <main id="main" tabindex="-1">
@@ -158,7 +159,7 @@
           <p class="ha-base split" aria-hidden="true"><em>grandes histórias.</em></p>
           <p class="ha-sub entra" style="--d:1s">Um cuidado especial para cada criança, com carinho, paciência e acolhimento.</p>
           <div class="ha-acoes entra" style="--d:1.15s">
-            <a class="botao botao-roxo magnetico" href="#agendar"><span>Agendar uma consulta</span><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+            <a class="botao botao-roxo magnetico" href="#agendar"><span>Agendar uma consulta</span><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             <a class="botao botao-linha magnetico" href="#clinica"><span>Conheça nossa clínica</span></a>
           </div>
           <a class="ha-nota entra" style="--d:1.3s" href="#avaliacoes" aria-label="Nota 5,0 no Google, com mais de 340 avaliações. Ver avaliações.">
@@ -175,18 +176,18 @@
           <p class="hf-titulo" aria-hidden="true">Pequenos sorrisos, <em>grandes histórias.</em></p>
           <p class="hf-sub">Um cuidado especial para cada criança, com carinho, paciência e acolhimento em cada etapa.</p>
           <div class="hf-acoes">
-            <a class="botao botao-claro magnetico" href="#agendar"><span>Agendar uma consulta</span><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+            <a class="botao botao-claro magnetico" href="#agendar"><span>Agendar uma consulta</span><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             <a class="botao botao-vidro magnetico" href="#clinica"><span>Conheça nossa clínica</span></a>
           </div>
         </div>
 
         <!-- enfeites em camadas de profundidade -->
-        <svg class="h-deco hd1" data-v="0.4" data-mouse="18" aria-hidden="true"><use href="#i-estrela"/></svg>
-        <svg class="h-deco hd2" data-v="0.9" data-mouse="-14" aria-hidden="true"><use href="#i-coracao"/></svg>
-        <svg class="h-deco hd3" data-v="1.5" data-mouse="26" aria-hidden="true"><use href="#i-brilho"/></svg>
-        <svg class="h-deco hd4" data-v="0.6" data-mouse="-20" aria-hidden="true"><use href="#i-dente"/></svg>
-        <svg class="h-deco hd5" data-v="2.2" data-mouse="30" aria-hidden="true"><use href="#i-estrela"/></svg>
-        <svg class="h-deco hd6" data-v="1.2" data-mouse="-24" aria-hidden="true"><use href="#i-brilho"/></svg>
+        <svg width="40" height="40" class="h-deco hd1" data-v="0.4" data-mouse="18" aria-hidden="true"><use href="#i-estrela"/></svg>
+        <svg width="40" height="40" class="h-deco hd2" data-v="0.9" data-mouse="-14" aria-hidden="true"><use href="#i-coracao"/></svg>
+        <svg width="40" height="40" class="h-deco hd3" data-v="1.5" data-mouse="26" aria-hidden="true"><use href="#i-brilho"/></svg>
+        <svg width="40" height="40" class="h-deco hd4" data-v="0.6" data-mouse="-20" aria-hidden="true"><use href="#i-dente"/></svg>
+        <svg width="40" height="40" class="h-deco hd5" data-v="2.2" data-mouse="30" aria-hidden="true"><use href="#i-estrela"/></svg>
+        <svg width="40" height="40" class="h-deco hd6" data-v="1.2" data-mouse="-24" aria-hidden="true"><use href="#i-brilho"/></svg>
 
         <div class="hero-progresso" aria-hidden="true"><span></span></div>
       </div>
@@ -195,9 +196,9 @@
     <!-- ============ 02 · FAIXA QUE CORRE COM A ROLAGEM ============ -->
     <div class="corrente" aria-hidden="true">
       <div class="corrente-trilho">
-        <span>Afeto</span><svg><use href="#i-estrela"/></svg><span>Paciência</span><svg><use href="#i-coracao"/></svg><span>Respeito</span><svg><use href="#i-brilho"/></svg><span>Prevenção</span><svg><use href="#i-estrela"/></svg><span>Ortodontia</span><svg><use href="#i-coracao"/></svg><span>Sedações</span><svg><use href="#i-brilho"/></svg>
-        <span>Afeto</span><svg><use href="#i-estrela"/></svg><span>Paciência</span><svg><use href="#i-coracao"/></svg><span>Respeito</span><svg><use href="#i-brilho"/></svg><span>Prevenção</span><svg><use href="#i-estrela"/></svg><span>Ortodontia</span><svg><use href="#i-coracao"/></svg><span>Sedações</span><svg><use href="#i-brilho"/></svg>
-        <span>Afeto</span><svg><use href="#i-estrela"/></svg><span>Paciência</span><svg><use href="#i-coracao"/></svg><span>Respeito</span><svg><use href="#i-brilho"/></svg><span>Prevenção</span><svg><use href="#i-estrela"/></svg><span>Ortodontia</span><svg><use href="#i-coracao"/></svg><span>Sedações</span><svg><use href="#i-brilho"/></svg>
+        <span>Afeto</span><svg width="24" height="24"><use href="#i-estrela"/></svg><span>Paciência</span><svg width="24" height="24"><use href="#i-coracao"/></svg><span>Respeito</span><svg width="24" height="24"><use href="#i-brilho"/></svg><span>Prevenção</span><svg width="24" height="24"><use href="#i-estrela"/></svg><span>Ortodontia</span><svg width="24" height="24"><use href="#i-coracao"/></svg><span>Sedações</span><svg width="24" height="24"><use href="#i-brilho"/></svg>
+        <span>Afeto</span><svg width="24" height="24"><use href="#i-estrela"/></svg><span>Paciência</span><svg width="24" height="24"><use href="#i-coracao"/></svg><span>Respeito</span><svg width="24" height="24"><use href="#i-brilho"/></svg><span>Prevenção</span><svg width="24" height="24"><use href="#i-estrela"/></svg><span>Ortodontia</span><svg width="24" height="24"><use href="#i-coracao"/></svg><span>Sedações</span><svg width="24" height="24"><use href="#i-brilho"/></svg>
+        <span>Afeto</span><svg width="24" height="24"><use href="#i-estrela"/></svg><span>Paciência</span><svg width="24" height="24"><use href="#i-coracao"/></svg><span>Respeito</span><svg width="24" height="24"><use href="#i-brilho"/></svg><span>Prevenção</span><svg width="24" height="24"><use href="#i-estrela"/></svg><span>Ortodontia</span><svg width="24" height="24"><use href="#i-coracao"/></svg><span>Sedações</span><svg width="24" height="24"><use href="#i-brilho"/></svg>
       </div>
     </div>
 
@@ -206,7 +207,7 @@
       <div class="fx-palco">
         <div class="manifesto-in">
           <div class="assinatura">
-            <svg class="dente-grande dente" data-humor="cena" viewBox="0 0 200 220" role="img" aria-label="Ilustração de um dentinho que deixa o medo e passa a sorrir">
+            <svg width="260" height="286" class="dente-grande dente" data-humor="cena" viewBox="0 0 200 220" role="img" aria-label="Ilustração de um dentinho que deixa o medo e passa a sorrir">
               <path class="dente-corpo" d="M100 32C72 12 30 18 28 64c-2 38 12 56 18 96 4 30 12 46 24 46 14 0 16-36 30-36s16 36 30 36c12 0 20-16 24-46 6-40 20-58 18-96-2-46-44-52-72-32z"/>
               <path class="dente-brilho" d="M52 56c4-12 16-18 26-16"/>
               <ellipse class="dente-bochecha" cx="58" cy="124" rx="12" ry="7"/>
@@ -228,10 +229,10 @@
             <p class="manifesto-corpo">A primeira experiência com o dentista pode marcar a infância. Por isso, acreditamos que cada criança merece ser recebida com <mark>atenção</mark>, <mark>respeito</mark>, <mark>carinho</mark> e <mark>paciência</mark>.</p>
           </div>
         </div>
-        <svg class="m-deco m1" data-fx-y="140,-160" aria-hidden="true"><use href="#i-estrela"/></svg>
-        <svg class="m-deco m2" data-fx-y="60,-260" data-fx-giro="0,40" aria-hidden="true"><use href="#i-coracao"/></svg>
-        <svg class="m-deco m3" data-fx-y="200,-80" aria-hidden="true"><use href="#i-brilho"/></svg>
-        <svg class="m-deco m4" data-fx-y="-40,-300" aria-hidden="true"><use href="#i-dente"/></svg>
+        <svg width="48" height="48" class="m-deco m1" data-fx-y="140,-160" aria-hidden="true"><use href="#i-estrela"/></svg>
+        <svg width="48" height="48" class="m-deco m2" data-fx-y="60,-260" data-fx-giro="0,40" aria-hidden="true"><use href="#i-coracao"/></svg>
+        <svg width="48" height="48" class="m-deco m3" data-fx-y="200,-80" aria-hidden="true"><use href="#i-brilho"/></svg>
+        <svg width="48" height="48" class="m-deco m4" data-fx-y="-40,-300" aria-hidden="true"><use href="#i-dente"/></svg>
       </div>
     </section>
 
@@ -249,7 +250,7 @@
           <figure><picture><source type="image/webp" srcset="assets/img/consulta-menino-800.webp"><img src="assets/img/consulta-menino-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Menino na cadeira odontológica lilás sendo atendido por uma profissional."></picture></figure>
           <div class="cp-texto">
             <span class="cp-num">01</span>
-            <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M25 30S13 23 13 15.5C13 12 15.6 10 18.3 10c2 0 3.6 1.2 4.4 2.7.8-1.5 2.4-2.7 4.4-2.7 2.7 0 5.3 2 5.3 5.5C32.4 23 25 30 25 30z"/><path d="M6 32c4 0 7 2 10 4h8c2 0 2 3 0 3h-6M16 41h14l12-7c2-1 0-4-2-3l-9 4"/></svg>
+            <svg width="48" height="48" class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M25 30S13 23 13 15.5C13 12 15.6 10 18.3 10c2 0 3.6 1.2 4.4 2.7.8-1.5 2.4-2.7 4.4-2.7 2.7 0 5.3 2 5.3 5.5C32.4 23 25 30 25 30z"/><path d="M6 32c4 0 7 2 10 4h8c2 0 2 3 0 3h-6M16 41h14l12-7c2-1 0-4-2-3l-9 4"/></svg>
             <h3>Acolhimento</h3>
             <p>Cada criança tem seu próprio tempo. Respeitamos sua individualidade e buscamos tornar cada visita mais tranquila.</p>
           </div>
@@ -258,14 +259,14 @@
           <figure><picture><source type="image/webp" srcset="assets/img/menina-laser-800.webp"><img src="assets/img/menina-laser-800.jpg" width="800" height="1064" loading="lazy" decoding="async" alt="Menina de blusa rosa sorrindo durante atendimento, segurando uma pelúcia."></picture></figure>
           <div class="cp-texto">
             <span class="cp-num">02</span>
-            <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V11z"/><path d="M24 17c-2-1.5-6-1-6 2.5 0 3 1.5 4.5 1.5 7 .5 3 1.5 4 2.3 4 1.4 0 1.4-3 2.2-3s.8 3 2.2 3c.8 0 1.8-1 2.3-4 0-2.5 1.5-4 1.5-7 0-3.5-4-4-6-2.5z"/></svg>
+            <svg width="48" height="48" class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V11z"/><path d="M24 17c-2-1.5-6-1-6 2.5 0 3 1.5 4.5 1.5 7 .5 3 1.5 4 2.3 4 1.4 0 1.4-3 2.2-3s.8 3 2.2 3c.8 0 1.8-1 2.3-4 0-2.5 1.5-4 1.5-7 0-3.5-4-4-6-2.5z"/></svg>
             <h3>Prevenção</h3>
             <p>Orientação e acompanhamento são importantes para construir hábitos saudáveis desde cedo.</p>
           </div>
         </article>
         <article class="cartao-pilha cp-amarelo" style="--i:2">
           <figure class="cp-arte" aria-hidden="true">
-            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+            <svg width="320" height="320" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
               <rect width="400" height="400" fill="#F6E7A8"/>
               <circle cx="320" cy="70" r="120" fill="#FBF1C8"/>
               <circle cx="60" cy="350" r="90" fill="#F6C8D8" opacity=".55"/>
@@ -282,7 +283,7 @@
           </figure>
           <div class="cp-texto">
             <span class="cp-num">03</span>
-            <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 15v24"/><path d="M33 4l1.4 2.9 3.2.5-2.3 2.2.5 3.2L33 11.3l-2.8 1.5.5-3.2-2.3-2.2 3.2-.5z"/></svg>
+            <svg width="48" height="48" class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 15v24"/><path d="M33 4l1.4 2.9 3.2.5-2.3 2.2.5 3.2L33 11.3l-2.8 1.5.5-3.2-2.3-2.2 3.2-.5z"/></svg>
             <h3>Educação</h3>
             <p>Ajudamos crianças e responsáveis a compreender a importância dos cuidados com a saúde bucal.</p>
           </div>
@@ -302,20 +303,20 @@
                  alt="Menino deitado na cadeira odontológica lilás, atendido de perto por uma profissional de jaleco lilás.">
           </picture>
         </div>
-        <svg class="e-deco e-longe e1" data-fx-y="80,-120" aria-hidden="true"><use href="#i-brilho"/></svg>
-        <svg class="e-deco e-longe e2" data-fx-y="120,-60" aria-hidden="true"><use href="#i-estrela"/></svg>
-        <svg class="e-deco e-meio e3" data-fx-y="260,-260" data-fx-giro="-10,20" aria-hidden="true"><use href="#i-coracao"/></svg>
-        <svg class="e-deco e-meio e4" data-fx-y="300,-200" aria-hidden="true"><use href="#i-dente"/></svg>
-        <svg class="e-deco e-perto e5" data-fx-y="600,-600" data-fx-giro="0,90" aria-hidden="true"><use href="#i-estrela"/></svg>
-        <svg class="e-deco e-perto e6" data-fx-y="700,-500" aria-hidden="true"><use href="#i-brilho"/></svg>
+        <svg width="40" height="40" class="e-deco e-longe e1" data-fx-y="80,-120" aria-hidden="true"><use href="#i-brilho"/></svg>
+        <svg width="40" height="40" class="e-deco e-longe e2" data-fx-y="120,-60" aria-hidden="true"><use href="#i-estrela"/></svg>
+        <svg width="40" height="40" class="e-deco e-meio e3" data-fx-y="260,-260" data-fx-giro="-10,20" aria-hidden="true"><use href="#i-coracao"/></svg>
+        <svg width="40" height="40" class="e-deco e-meio e4" data-fx-y="300,-200" aria-hidden="true"><use href="#i-dente"/></svg>
+        <svg width="40" height="40" class="e-deco e-perto e5" data-fx-y="600,-600" data-fx-giro="0,90" aria-hidden="true"><use href="#i-estrela"/></svg>
+        <svg width="40" height="40" class="e-deco e-perto e6" data-fx-y="700,-500" aria-hidden="true"><use href="#i-brilho"/></svg>
         <div class="exp-intro">
           <p class="rotulo">Experiência infantil</p>
           <h2 id="exp-titulo">Um ambiente onde o sorriso vem <em>naturalmente.</em></h2>
         </div>
         <ul class="exp-etiquetas" aria-hidden="true">
-          <li class="et et1" data-fx-opacidade="0,1" data-fx-y="40,-30" data-fx-faixa="0.42,0.62"><svg><use href="#i-coracao"/></svg>Afeto</li>
-          <li class="et et2" data-fx-opacidade="0,1" data-fx-y="60,-50" data-fx-faixa="0.5,0.7"><svg><use href="#i-estrela"/></svg>Paciência</li>
-          <li class="et et3" data-fx-opacidade="0,1" data-fx-y="50,-20" data-fx-faixa="0.58,0.78"><svg><use href="#i-brilho"/></svg>Respeito</li>
+          <li class="et et1" data-fx-opacidade="0,1" data-fx-y="40,-30" data-fx-faixa="0.42,0.62"><svg width="24" height="24"><use href="#i-coracao"/></svg>Afeto</li>
+          <li class="et et2" data-fx-opacidade="0,1" data-fx-y="60,-50" data-fx-faixa="0.5,0.7"><svg width="24" height="24"><use href="#i-estrela"/></svg>Paciência</li>
+          <li class="et et3" data-fx-opacidade="0,1" data-fx-y="50,-20" data-fx-faixa="0.58,0.78"><svg width="24" height="24"><use href="#i-brilho"/></svg>Respeito</li>
         </ul>
         <div class="exp-final">
           <p>Queremos que cada criança se sinta confortável, respeitada e acolhida. Cada detalhe da experiência deve contribuir para uma relação positiva com o cuidado odontológico.</p>
@@ -327,7 +328,7 @@
     <section class="escova" id="escovar" aria-labelledby="escova-titulo">
       <div class="escova-palco">
         <div class="escova-arte">
-          <svg class="dente dente-escova" data-humor="escova" viewBox="0 0 200 220" aria-hidden="true">
+          <svg width="260" height="286" class="dente dente-escova" data-humor="escova" viewBox="0 0 200 220" aria-hidden="true">
             <path class="dente-corpo" d="M100 32C72 12 30 18 28 64c-2 38 12 56 18 96 4 30 12 46 24 46 14 0 16-36 30-36s16 36 30 36c12 0 20-16 24-46 6-40 20-58 18-96-2-46-44-52-72-32z"/>
             <g class="manchas"><circle cx="62" cy="70" r="9"/><circle cx="140" cy="150" r="11"/><circle cx="128" cy="62" r="6"/><circle cx="70" cy="160" r="7"/><circle cx="150" cy="96" r="5"/></g>
             <ellipse class="dente-bochecha" cx="58" cy="124" rx="12" ry="7"/>
@@ -339,15 +340,15 @@
             <path class="dente-olho-feliz" d="M66 104q10-12 20 0M114 104q10-12 20 0"/>
             <path class="dente-boca" d="M78 136Q100 116 122 136"/>
           </svg>
-          <svg class="escova-objeto" viewBox="0 0 220 60" aria-hidden="true">
+          <svg width="220" height="60" class="escova-objeto" viewBox="0 0 220 60" aria-hidden="true">
             <rect x="60" y="22" width="156" height="16" rx="8" fill="#A88BDF"/>
             <rect x="8" y="16" width="62" height="28" rx="10" fill="#7052A5"/>
             <g fill="#fff" stroke="#E9DFF8" stroke-width="1"><rect x="12" y="2" width="6" height="16" rx="2"/><rect x="21" y="0" width="6" height="18" rx="2"/><rect x="30" y="2" width="6" height="16" rx="2"/><rect x="39" y="0" width="6" height="18" rx="2"/><rect x="48" y="2" width="6" height="16" rx="2"/><rect x="57" y="0" width="6" height="18" rx="2"/></g>
           </svg>
           <span class="espuma e-1" aria-hidden="true"></span><span class="espuma e-2" aria-hidden="true"></span><span class="espuma e-3" aria-hidden="true"></span><span class="espuma e-4" aria-hidden="true"></span>
-          <svg class="brilho-final bf1" aria-hidden="true"><use href="#i-brilho"/></svg>
-          <svg class="brilho-final bf2" aria-hidden="true"><use href="#i-brilho"/></svg>
-          <svg class="brilho-final bf3" aria-hidden="true"><use href="#i-estrela"/></svg>
+          <svg width="32" height="32" class="brilho-final bf1" aria-hidden="true"><use href="#i-brilho"/></svg>
+          <svg width="32" height="32" class="brilho-final bf2" aria-hidden="true"><use href="#i-brilho"/></svg>
+          <svg width="32" height="32" class="brilho-final bf3" aria-hidden="true"><use href="#i-estrela"/></svg>
         </div>
 
         <div class="escova-texto">
@@ -355,7 +356,7 @@
           <h2 id="escova-titulo" data-fx="subir">Um minutinho de escova, <em>um sorriso inteiro.</em></h2>
           <p class="escova-lede" data-fx="surgir" data-fx-atraso="120">Segure o botão e ajude o dentinho a ficar limpinho.</p>
           <button class="segurar" type="button" aria-describedby="escova-dica">
-            <svg class="segurar-anel" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><circle class="anel-progresso" cx="32" cy="32" r="28"/></svg>
+            <svg width="56" height="56" class="segurar-anel" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><circle class="anel-progresso" cx="32" cy="32" r="28"/></svg>
             <span class="segurar-rotulo">Segure para escovar</span>
           </button>
           <p id="escova-dica" class="escova-dica">Funciona com o mouse, com o dedo ou segurando a barra de espaço.</p>
@@ -385,30 +386,30 @@
               <p>Cada criança é avaliada de forma individual. A equipe orienta a família sobre o cuidado mais adequado.</p>            </article>
             <article class="tc tc-servico s-amarelo">
               <span class="tc-num">01</span>
-              <svg class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8l18 7v13c0 12-8 21-18 26-10-5-18-14-18-26V15z" fill="#fff"/><path d="M32 23c-2.6-2-8-1.4-8 3.4 0 4 2 6 2 9.4.7 4 2 5.4 3 5.4 1.9 0 1.9-4 3-4s1.1 4 3 4c1 0 2.3-1.4 3-5.4 0-3.4 2-5.4 2-9.4 0-4.8-5.4-5.4-8-3.4z" fill="#E9DFF8"/><path d="M48 6l1.2 3 3 1.2-3 1.2L48 14.4 46.8 11.4l-3-1.2 3-1.2z" fill="#7052A5"/></svg>
+              <svg width="140" height="140" class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8l18 7v13c0 12-8 21-18 26-10-5-18-14-18-26V15z" fill="#fff"/><path d="M32 23c-2.6-2-8-1.4-8 3.4 0 4 2 6 2 9.4.7 4 2 5.4 3 5.4 1.9 0 1.9-4 3-4s1.1 4 3 4c1 0 2.3-1.4 3-5.4 0-3.4 2-5.4 2-9.4 0-4.8-5.4-5.4-8-3.4z" fill="#E9DFF8"/><path d="M48 6l1.2 3 3 1.2-3 1.2L48 14.4 46.8 11.4l-3-1.2 3-1.2z" fill="#7052A5"/></svg>
               <h3>Prevenção</h3>
               <p>Acompanhamento e orientação para a família manter a saúde bucal da criança desde os primeiros dentinhos.</p>
-              <a class="tc-link" data-whats data-msg="Olá! Gostaria de saber mais sobre Prevenção para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener">Saber mais <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+              <a class="tc-link" data-whats data-msg="Olá! Gostaria de saber mais sobre Prevenção para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener">Saber mais <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             </article>
             <article class="tc tc-servico s-rosa">
               <span class="tc-num">02</span>
-              <svg class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><g fill="#fff" stroke="#7052A5" stroke-width="2"><path d="M14 22c0-4 8-4 8 0v14c0 5-8 5-8 0z"/><path d="M28 20c0-4 8-4 8 0v16c0 5-8 5-8 0z"/><path d="M42 22c0-4 8-4 8 0v14c0 5-8 5-8 0z"/></g><path d="M10 30h44" stroke="#7052A5" stroke-width="2.4" stroke-linecap="round"/><g fill="#A88BDF"><rect x="15.5" y="27.5" width="5" height="5" rx="1"/><rect x="29.5" y="27.5" width="5" height="5" rx="1"/><rect x="43.5" y="27.5" width="5" height="5" rx="1"/></g></svg>
+              <svg width="140" height="140" class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><g fill="#fff" stroke="#7052A5" stroke-width="2"><path d="M14 22c0-4 8-4 8 0v14c0 5-8 5-8 0z"/><path d="M28 20c0-4 8-4 8 0v16c0 5-8 5-8 0z"/><path d="M42 22c0-4 8-4 8 0v14c0 5-8 5-8 0z"/></g><path d="M10 30h44" stroke="#7052A5" stroke-width="2.4" stroke-linecap="round"/><g fill="#A88BDF"><rect x="15.5" y="27.5" width="5" height="5" rx="1"/><rect x="29.5" y="27.5" width="5" height="5" rx="1"/><rect x="43.5" y="27.5" width="5" height="5" rx="1"/></g></svg>
               <h3>Ortodontia</h3>
               <p>Atenção ao desenvolvimento da arcada e ao posicionamento dos dentes ao longo da infância.</p>
-              <a class="tc-link" data-whats data-msg="Olá! Gostaria de saber mais sobre Ortodontia para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener">Saber mais <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+              <a class="tc-link" data-whats data-msg="Olá! Gostaria de saber mais sobre Ortodontia para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener">Saber mais <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             </article>
             <article class="tc tc-servico s-lavanda">
               <span class="tc-num">03</span>
-              <svg class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><path d="M38 12a18 18 0 1 0 14 29A16 16 0 0 1 38 12z" fill="#fff"/><path d="M18 46h26a7 7 0 0 0 0-14 10 10 0 0 0-19-1 7.5 7.5 0 0 0-7 15z" fill="#F6C8D8"/><path d="M50 14l1 2.4 2.4 1-2.4 1L50 20.8 49 18.4l-2.4-1 2.4-1z M14 16l.8 1.8 1.8.8-1.8.8L14 21.2l-.8-1.8-1.8-.8 1.8-.8z" fill="#7052A5"/></svg>
+              <svg width="140" height="140" class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><path d="M38 12a18 18 0 1 0 14 29A16 16 0 0 1 38 12z" fill="#fff"/><path d="M18 46h26a7 7 0 0 0 0-14 10 10 0 0 0-19-1 7.5 7.5 0 0 0-7 15z" fill="#F6C8D8"/><path d="M50 14l1 2.4 2.4 1-2.4 1L50 20.8 49 18.4l-2.4-1 2.4-1z M14 16l.8 1.8 1.8.8-1.8.8L14 21.2l-.8-1.8-1.8-.8 1.8-.8z" fill="#7052A5"/></svg>
               <h3>Sedações</h3>
               <p>Opção indicada após avaliação profissional, para que o tratamento aconteça com mais conforto em situações específicas.</p>
-              <a class="tc-link" data-whats data-msg="Olá! Gostaria de saber mais sobre atendimento com sedação para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener">Saber mais <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+              <a class="tc-link" data-whats data-msg="Olá! Gostaria de saber mais sobre atendimento com sedação para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener">Saber mais <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             </article>
             <article class="tc tc-fim">
-              <svg class="tc-fim-dente" aria-hidden="true"><use href="#i-dente"/></svg>
+              <svg width="100" height="100" class="tc-fim-dente" aria-hidden="true"><use href="#i-dente"/></svg>
               <h3>Não sabe por onde começar?</h3>
               <p>Conte um pouco sobre seu filho e a equipe orienta o primeiro passo.</p>
-              <a class="botao botao-roxo magnetico" href="#agendar"><span>Falar com a clínica</span><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
+              <a class="botao botao-roxo magnetico" href="#agendar"><span>Falar com a clínica</span><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             </article>
           </div>
         </div>
@@ -427,12 +428,12 @@
           <span class="g-par" data-fx-paralaxe="0.05"><picture><source type="image/webp" srcset="assets/img/menina-laser-800.webp"><img src="assets/img/menina-laser-800.jpg" data-grande="assets/img/menina-laser-1600.webp" width="800" height="1064" loading="lazy" decoding="async" alt="Menina com óculos de proteção sorrindo durante atendimento, segurando uma pelúcia rosa."></picture></span>
         </button>
         <div class="g-item g-b g-citacao revelar">
-          <svg class="g-citacao-dente" aria-hidden="true"><use href="#i-dente"/></svg>
+          <svg width="56" height="56" class="g-citacao-dente" aria-hidden="true"><use href="#i-dente"/></svg>
           <p>Transformamos medos em <em>sorrisos.</em></p>
           <span class="g-citacao-fonte">@palhoca.odontopediatriafetiva</span>
         </div>
         <div class="g-item g-c g-frase revelar">
-          <svg aria-hidden="true"><use href="#i-coracao"/></svg>
+          <svg width="24" height="24" aria-hidden="true"><use href="#i-coracao"/></svg>
           <p>Afeto,<br>paciência,<br><em>respeito.</em></p>
         </div>
         <button class="g-item g-d revelar" type="button" aria-label="Ampliar foto: menino sendo atendido na cadeira lilás" data-legenda="Cada etapa explicada e acompanhada de perto.">
@@ -441,12 +442,12 @@
         <a class="g-item g-e g-nota revelar" href="#avaliacoes">
           <span class="g-nota-num">5,0</span>
           <span class="g-nota-txt"><span class="estrelas" aria-hidden="true">★★★★★</span><strong>no Google</strong>mais de 340 avaliações de famílias</span>
-          <span class="g-nota-link">Ver o que as famílias destacam <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span>
+          <span class="g-nota-link">Ver o que as famílias destacam <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span>
         </a>
         <a class="g-item g-f g-insta revelar" href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener">
-          <svg class="g-insta-dente" aria-hidden="true"><use href="#i-dente"/></svg>
+          <svg width="72" height="72" class="g-insta-dente" aria-hidden="true"><use href="#i-dente"/></svg>
           <span class="g-insta-txt">Mais momentos no Instagram</span>
-          <span class="g-insta-user"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>@palhoca.odontopediatriafetiva</span>
+          <span class="g-insta-user"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-insta"/></svg>@palhoca.odontopediatriafetiva</span>
         </a>
       </div>
     </section>
@@ -456,27 +457,27 @@
       <div class="duvidas-cab">
         <h2 id="duvidas-titulo" data-fx="subir">Dúvidas de <em>pai e mãe.</em></h2>
         <p data-fx="surgir" data-fx-atraso="120">As perguntas que mais aparecem antes da primeira consulta.</p>
-        <svg class="duvidas-dente flutua" aria-hidden="true"><use href="#i-dente"/></svg>
+        <svg width="64" height="64" class="duvidas-dente flutua" aria-hidden="true"><use href="#i-dente"/></svg>
       </div>
       <div class="acordeao">
         <div class="pergunta">
-          <h3><button type="button" aria-expanded="false" aria-controls="r1" id="p1">Com que idade levar meu filho ao dentista pela primeira vez?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
+          <h3><button type="button" aria-expanded="false" aria-controls="r1" id="p1">Com que idade levar meu filho ao dentista pela primeira vez?<svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
           <div class="resposta" id="r1" role="region" aria-labelledby="p1"><div><p>A orientação da Associação Brasileira de Odontopediatria é fazer a primeira visita quando nasce o primeiro dentinho, ou antes de o bebê completar um ano. Se seu filho já é maior e nunca foi, tudo bem: o melhor momento é agora.</p></div></div>
         </div>
         <div class="pergunta">
-          <h3><button type="button" aria-expanded="false" aria-controls="r2" id="p2">Meu filho tem medo. E se ele chorar?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
+          <h3><button type="button" aria-expanded="false" aria-controls="r2" id="p2">Meu filho tem medo. E se ele chorar?<svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
           <div class="resposta" id="r2" role="region" aria-labelledby="p2"><div><p>Chorar faz parte e não é problema. O medo costuma vir do que é desconhecido, por isso a equipe respeita o tempo de cada criança, com paciência e sem pressa.</p></div></div>
         </div>
         <div class="pergunta">
-          <h3><button type="button" aria-expanded="false" aria-controls="r3" id="p3">Como preparo meu filho para a consulta?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
+          <h3><button type="button" aria-expanded="false" aria-controls="r3" id="p3">Como preparo meu filho para a consulta?<svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
           <div class="resposta" id="r3" role="region" aria-labelledby="p3"><div><p>Fale do dentista com naturalidade. Evite usar a consulta como ameaça e evite contar experiências ruins. Uma dica simples: diga que alguém vai contar os dentinhos dele.</p></div></div>
         </div>
         <div class="pergunta">
-          <h3><button type="button" aria-expanded="false" aria-controls="r4" id="p4">O que é a sedação e quando ela é indicada?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
+          <h3><button type="button" aria-expanded="false" aria-controls="r4" id="p4">O que é a sedação e quando ela é indicada?<svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
           <div class="resposta" id="r4" role="region" aria-labelledby="p4"><div><p>É um recurso para situações específicas, por exemplo quando a ansiedade é intensa e outras abordagens não bastam. A indicação é sempre individual, feita pelo profissional depois da avaliação e explicada para a família antes.</p></div></div>
         </div>
         <div class="pergunta">
-          <h3><button type="button" aria-expanded="false" aria-controls="r5" id="p5">Como faço para agendar?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
+          <h3><button type="button" aria-expanded="false" aria-controls="r5" id="p5">Como faço para agendar?<svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
           <div class="resposta" id="r5" role="region" aria-labelledby="p5"><div><p>Pelo WhatsApp (48) 99157-8653 ou pelo formulário logo abaixo. Ele já monta a mensagem para você.</p></div></div>
         </div>
       </div>
@@ -490,9 +491,9 @@
     <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
       <div class="equipe-in">
         <div class="perfil-retrato" aria-hidden="true">
-          <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#E9DFF8"/><circle cx="100" cy="100" r="74" fill="#FFFCFA"/><text x="100" y="128" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="84" fill="#7052A5">M</text></svg>
-          <svg class="pr-estrela" viewBox="0 0 48 48"><use href="#i-estrela"/></svg>
-          <svg class="pr-coracao" viewBox="0 0 48 48"><use href="#i-coracao"/></svg>
+          <svg width="132" height="132" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#E9DFF8"/><circle cx="100" cy="100" r="74" fill="#FFFCFA"/><text x="100" y="128" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="84" fill="#7052A5">M</text></svg>
+          <svg width="30" height="30" class="pr-estrela" viewBox="0 0 48 48"><use href="#i-estrela"/></svg>
+          <svg width="24" height="24" class="pr-coracao" viewBox="0 0 48 48"><use href="#i-coracao"/></svg>
         </div>
         <div class="equipe-texto">
           <p class="rotulo" data-fx="surgir">Quem cuida</p>
@@ -524,33 +525,33 @@
           <h2 id="avaliacoes-titulo" data-fx="subir">O que as famílias <em>mais destacam.</em></h2>
           <p data-fx="surgir" data-fx-atraso="120">Os temas que mais se repetem nas avaliações públicas da clínica.</p>
           <div class="av-controles">
-            <button class="redondo" type="button" data-av="-1" aria-label="Tema anterior"><svg class="ic" aria-hidden="true"><use href="#i-esq"/></svg></button>
-            <button class="redondo" type="button" data-av="1" aria-label="Próximo tema"><svg class="ic" aria-hidden="true"><use href="#i-dir"/></svg></button>
+            <button class="redondo" type="button" data-av="-1" aria-label="Tema anterior"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-esq"/></svg></button>
+            <button class="redondo" type="button" data-av="1" aria-label="Próximo tema"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-dir"/></svg></button>
           </div>
         </div>
       </div>
 
       <div class="av-trilho" tabindex="0" role="region" aria-label="Temas das avaliações (role para o lado)">
         <article class="av-cartao">
-          <svg class="av-icone" aria-hidden="true"><use href="#i-coracao"/></svg>
+          <svg width="48" height="48" class="av-icone" aria-hidden="true"><use href="#i-coracao"/></svg>
           <h3>Carinho</h3>
           <p>Uma das palavras que mais aparecem: as famílias contam que os filhos são recebidos com carinho.</p>
           <span class="av-meta">Termo presente em 23 avaliações</span>
         </article>
         <article class="av-cartao">
-          <svg class="av-icone" aria-hidden="true"><use href="#i-brilho"/></svg>
+          <svg width="48" height="48" class="av-icone" aria-hidden="true"><use href="#i-brilho"/></svg>
           <h3>Atenção</h3>
           <p>Pais destacam a atenção da equipe e as explicações claras, com espaço para tirar todas as dúvidas.</p>
           <span class="av-meta">Termo presente em 17 avaliações</span>
         </article>
         <article class="av-cartao">
-          <svg class="av-icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+          <svg width="48" height="48" class="av-icone" aria-hidden="true"><use href="#i-estrela"/></svg>
           <h3>Paciência</h3>
           <p>A paciência com cada criança, inclusive com quem chega com receio, aparece com frequência.</p>
           <span class="av-meta">Termo presente em 13 avaliações</span>
         </article>
         <article class="av-cartao">
-          <svg class="av-icone" aria-hidden="true"><use href="#i-dente"/></svg>
+          <svg width="48" height="48" class="av-icone" aria-hidden="true"><use href="#i-dente"/></svg>
           <h3>Ambiente</h3>
           <p>O consultório é descrito como acolhedor e pensado para as crianças se sentirem à vontade.</p>
           <span class="av-meta">Tema recorrente nas avaliações</span>
@@ -559,7 +560,7 @@
           <span class="av-numero-p">5,0 ★</span>
           <h3>Leia as avaliações completas</h3>
           <p>Veja os relatos das famílias direto no perfil oficial do Google.</p>
-          <span class="av-link">Abrir no Google <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span>
+          <span class="av-link">Abrir no Google <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span>
         </a>
       </div>
       <div class="av-pontos" aria-hidden="true"></div>
@@ -572,8 +573,8 @@
           <h2 id="agendar-titulo" class="split-rolagem">O próximo sorriso feliz pode ser o <em>do seu filho.</em></h2>
           <p data-fx="surgir" data-fx-atraso="200">Estamos prontos para receber sua família com carinho e atenção. Preencha e a mensagem chega pronta no nosso WhatsApp.</p>
           <div class="agendar-arte" aria-hidden="true">
-            <div class="cta-orbita"><svg class="o1"><use href="#i-estrela"/></svg><svg class="o2"><use href="#i-coracao"/></svg><svg class="o3"><use href="#i-brilho"/></svg></div>
-            <svg class="dente dente-cta flutua f3" viewBox="0 0 200 220">
+            <div class="cta-orbita"><svg width="28" height="28" class="o1"><use href="#i-estrela"/></svg><svg width="28" height="28" class="o2"><use href="#i-coracao"/></svg><svg width="28" height="28" class="o3"><use href="#i-brilho"/></svg></div>
+            <svg width="110" height="121" class="dente dente-cta flutua f3" viewBox="0 0 200 220">
               <path class="dente-corpo" d="M100 32C72 12 30 18 28 64c-2 38 12 56 18 96 4 30 12 46 24 46 14 0 16-36 30-36s16 36 30 36c12 0 20-16 24-46 6-40 20-58 18-96-2-46-44-52-72-32z"/>
               <path class="dente-brilho" d="M52 56c4-12 16-18 26-16"/>
               <ellipse class="dente-bochecha" cx="58" cy="124" rx="12" ry="7" style="opacity:1"/>
@@ -613,7 +614,7 @@
             <label for="f-msg">Quer contar mais alguma coisa? <small>(opcional)</small></label>
             <textarea id="f-msg" name="mensagem" rows="3" placeholder="Ex.: ele tem um pouco de medo"></textarea>
           </div>
-          <button class="botao botao-roxo botao-g magnetico" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Enviar pelo WhatsApp</span></button>
+          <button class="botao botao-roxo botao-g magnetico" type="submit"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Enviar pelo WhatsApp</span></button>
           <p class="form-nota">Ao enviar, o WhatsApp abre com sua mensagem pronta para a clínica. É só tocar em enviar.</p>
           <p class="form-ok" role="status" aria-live="polite"></p>
         </form>
@@ -626,15 +627,15 @@
         <p class="rotulo" data-fx="surgir">Localização</p>
         <h2 id="local-titulo" data-fx="subir">Venha nos <em>visitar.</em></h2>
         <address class="local-endereco" data-fx="surgir" data-fx-atraso="120">
-          <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
+          <svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
           <span>Avenida Atílio Pedro Pagani, 115, sala 1201<br>Pagani, Palhoça, SC<br>CEP 88132-149</span>
         </address>
         <p class="local-estacionamento" data-fx="surgir" data-fx-atraso="160"><strong>Estacionamento:</strong> rotativo no Giassi do Shopping Via Catarina, em frente ao prédio.</p>
         <div class="local-acoes" data-fx="surgir" data-fx-atraso="220">
-          <a class="botao botao-roxo magnetico" href="https://www.google.com/maps/dir/?api=1&amp;destination=Avenida%20At%C3%ADlio%20Pedro%20Pagani%2C%20115%2C%20Pagani%2C%20Palho%C3%A7a%20SC%2C%2088132-149" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-rota"/></svg><span>Como chegar</span></a>
-          <a class="botao botao-linha magnetico" data-whats data-msg="Olá! Gostaria de agendar uma consulta para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>(48) 99157-8653</span></a>
+          <a class="botao botao-roxo magnetico" href="https://www.google.com/maps/dir/?api=1&amp;destination=Avenida%20At%C3%ADlio%20Pedro%20Pagani%2C%20115%2C%20Pagani%2C%20Palho%C3%A7a%20SC%2C%2088132-149" target="_blank" rel="noopener"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-rota"/></svg><span>Como chegar</span></a>
+          <a class="botao botao-linha magnetico" data-whats data-msg="Olá! Gostaria de agendar uma consulta para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>(48) 99157-8653</span></a>
         </div>
-        <a class="local-insta" href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener" data-fx="surgir" data-fx-atraso="300"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>@palhoca.odontopediatriafetiva</a>
+        <a class="local-insta" href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener" data-fx="surgir" data-fx-atraso="300"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-insta"/></svg>@palhoca.odontopediatriafetiva</a>
       </div>
       <div class="local-mapa" data-fx="crescer">
         <iframe title="Mapa: Avenida Atílio Pedro Pagani, 115, Palhoça, SC"
@@ -648,7 +649,7 @@
     <div class="rodape-in">
       <div class="rodape-marca">
         <a class="marca marca-clara" href="#inicio" aria-label="Voltar ao início">
-          <svg class="marca-simbolo" aria-hidden="true"><use href="#i-logo"/></svg>
+          <svg width="44" height="44" class="marca-simbolo" aria-hidden="true"><use href="#i-logo"/></svg>
           <span class="marca-texto"><strong>Odontopediatria Afetiva</strong><small>Palhoça · SC</small></span>
         </a>
         <p class="rodape-frase">Transformamos medos em <em>sorrisos.</em></p>
@@ -657,9 +658,9 @@
         <a href="#clinica">A clínica</a><a href="#cuidados">Cuidados</a><a href="#galeria">Galeria</a><a href="#avaliacoes">Avaliações</a><a href="#duvidas">Dúvidas</a><a href="#agendar">Agendar</a>
       </nav>
       <div class="rodape-contato">
-        <a data-whats data-msg="Olá! Gostaria de agendar uma consulta para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>(48) 99157-8653</a>
-        <a href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Instagram</a>
-        <p><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Av. Atílio Pedro Pagani, 115, sala 1201 · Pagani, Palhoça, SC · 88132-149</p>
+        <a data-whats data-msg="Olá! Gostaria de agendar uma consulta para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-chat"/></svg>(48) 99157-8653</a>
+        <a href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-insta"/></svg>Instagram</a>
+        <p><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Av. Atílio Pedro Pagani, 115, sala 1201 · Pagani, Palhoça, SC · 88132-149</p>
       </div>
     </div>
     <p class="rodape-gigante" aria-hidden="true"><span>Afetiva</span></p>
@@ -669,7 +670,7 @@
   </footer>
 
   <a class="flutuante" href="#agendar" aria-label="Agendar uma consulta">
-    <svg class="dente dente-mini" data-humor="pagina" viewBox="0 0 200 220" aria-hidden="true">
+    <svg width="40" height="44" class="dente dente-mini" data-humor="pagina" viewBox="0 0 200 220" aria-hidden="true">
       <path class="dente-corpo" d="M100 32C72 12 30 18 28 64c-2 38 12 56 18 96 4 30 12 46 24 46 14 0 16-36 30-36s16 36 30 36c12 0 20-16 24-46 6-40 20-58 18-96-2-46-44-52-72-32z"/>
       <ellipse class="dente-bochecha" cx="58" cy="124" rx="12" ry="7"/>
       <ellipse class="dente-bochecha" cx="142" cy="124" rx="12" ry="7"/>
@@ -682,13 +683,13 @@
   </a>
 
   <dialog class="lightbox" aria-label="Imagem ampliada">
-    <button class="lb-fechar redondo" type="button" aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
-    <button class="lb-nav lb-ant redondo" type="button" aria-label="Imagem anterior"><svg class="ic" aria-hidden="true"><use href="#i-esq"/></svg></button>
+    <button class="lb-fechar redondo" type="button" aria-label="Fechar"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    <button class="lb-nav lb-ant redondo" type="button" aria-label="Imagem anterior"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-esq"/></svg></button>
     <figure><img alt=""><figcaption></figcaption></figure>
-    <button class="lb-nav lb-prox redondo" type="button" aria-label="Próxima imagem"><svg class="ic" aria-hidden="true"><use href="#i-dir"/></svg></button>
+    <button class="lb-nav lb-prox redondo" type="button" aria-label="Próxima imagem"><svg width="20" height="20" class="ic" aria-hidden="true"><use href="#i-dir"/></svg></button>
   </dialog>
 
-  <script src="assets/sites-incriveis.js" defer></script>
-  <script src="assets/site.js" defer></script>
+  <script src="assets/sites-incriveis.js?v=20261129c" defer></script>
+  <script src="assets/site.js?v=20261129c" defer></script>
 </body>
 </html>
