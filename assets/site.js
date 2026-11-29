@@ -142,6 +142,7 @@
   var denteMini = doc.querySelector('.dente[data-humor="pagina"]');
   var corpoManifesto = doc.querySelector(".manifesto-corpo");
   var flutuante = doc.querySelector(".flutuante");
+  var botaoSegurar = doc.querySelector(".segurar");
   var heroFinal = doc.querySelector(".hero-final");
   var heroDecos = Array.prototype.slice.call(doc.querySelectorAll(".h-deco"));
   var contador = doc.querySelector(".cc-atual");
@@ -212,7 +213,10 @@
       var sobre = ag.top < vh * 0.85 && ag.bottom > 0;
       var depoisHero = hero ? hero.getBoundingClientRect().bottom < vh * 0.5 : window.scrollY > vh;
       var noFim = window.scrollY > altura - 160;
-      flutuante.classList.toggle("visivel", depoisHero && !sobre && !noFim);
+      // não cobre o botão do momento interativo
+      var seg = botaoSegurar ? botaoSegurar.getBoundingClientRect() : null;
+      var sobreSegurar = seg && seg.bottom > 0 && seg.top < vh;
+      flutuante.classList.toggle("visivel", depoisHero && !sobre && !noFim && !sobreSegurar);
     }
     if (denteMini) pintarDente(denteMini, limitar(pPag * 1.6, 0, 1));
 
@@ -446,6 +450,36 @@
       if (!janela) window.location.href = url;
       ok.textContent = "Abrimos o WhatsApp com sua mensagem. É só tocar em enviar.";
     });
+  }
+
+  /* ---------- carrossel de avaliações ---------- */
+  var avTrilho = doc.querySelector(".av-trilho");
+  if (avTrilho) {
+    var avCartoes = Array.prototype.slice.call(avTrilho.children);
+    var avPontos = doc.querySelector(".av-pontos");
+    avCartoes.forEach(function () { avPontos.appendChild(doc.createElement("i")); });
+    var avPasso = function () { return avCartoes[0].getBoundingClientRect().width + 20; };
+    doc.querySelectorAll("[data-av]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        avTrilho.scrollBy({ left: avPasso() * parseInt(b.getAttribute("data-av"), 10), behavior: reduzido ? "auto" : "smooth" });
+      });
+    });
+    var avMarcar = function () {
+      var max = avTrilho.scrollWidth - avTrilho.clientWidth;
+      var idx = avTrilho.scrollLeft >= max - 4 ? avCartoes.length - 1 : Math.round(avTrilho.scrollLeft / avPasso());
+      Array.prototype.forEach.call(avPontos.children, function (p, i) { p.classList.toggle("on", i === idx); });
+      var tr = avTrilho.getBoundingClientRect();
+      avCartoes.forEach(function (c) {
+        var r = c.getBoundingClientRect();
+        c.classList.toggle("fora", r.right > tr.right + 20 || r.left < tr.left - 20);
+      });
+      var botoes = doc.querySelectorAll("[data-av]");
+      botoes[0].disabled = avTrilho.scrollLeft <= 4;
+      botoes[1].disabled = avTrilho.scrollLeft >= max - 4;
+    };
+    avTrilho.addEventListener("scroll", function () { requestAnimationFrame(avMarcar); }, { passive: true });
+    window.addEventListener("resize", avMarcar);
+    avMarcar();
   }
 
   /* ---------- lightbox ---------- */

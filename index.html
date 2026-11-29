@@ -6,17 +6,21 @@
   <title>Odontopediatria Afetiva Palhoça | Dentista para crianças em Palhoça, SC</title>
   <meta name="description" content="Odontopediatria em Palhoça, SC, com afeto, paciência e respeito. Prevenção, ortodontia e sedações para crianças. Agende pelo WhatsApp (48) 99157-8653.">
   <meta name="theme-color" content="#FFFCFA">
-  <!-- DEPLOY STEP: quando o domínio estiver no ar, descomente e ajuste com a URL absoluta
-  <link rel="canonical" href="https://SEU-DOMINIO.com.br/">
-  <meta property="og:url" content="https://SEU-DOMINIO.com.br/"> -->
+  <!-- DEPLOY STEP: se o site ganhar domínio próprio, troque https://odontologiaafetiva.vercel.app
+       aqui, no og:image, nos dados estruturados, no sitemap.xml e no robots.txt -->
+  <link rel="canonical" href="https://odontologiaafetiva.vercel.app/">
+  <meta property="og:url" content="https://odontologiaafetiva.vercel.app/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Odontopediatria Afetiva Palhoça">
   <meta property="og:title" content="Odontopediatria Afetiva Palhoça. Pequenos sorrisos, grandes histórias.">
   <meta property="og:description" content="Cuidado odontológico infantil com afeto, paciência e respeito, em Palhoça, SC.">
-  <!-- DEPLOY STEP: troque por URL absoluta (https://dominio/assets/img/menina-laser-1600.jpg) -->
-  <meta property="og:image" content="assets/img/menina-laser-1600.jpg">
+  <meta property="og:image" content="https://odontologiaafetiva.vercel.app/assets/img/og-compartilhar.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Menina sorrindo durante atendimento na Odontopediatria Afetiva Palhoça">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cg fill='%23F6E7A8'%3E%3Ccircle cx='24' cy='9' r='8'/%3E%3Ccircle cx='39' cy='24' r='8'/%3E%3Ccircle cx='24' cy='39' r='8'/%3E%3Ccircle cx='9' cy='24' r='8'/%3E%3Ccircle cx='34.6' cy='13.4' r='8'/%3E%3Ccircle cx='34.6' cy='34.6' r='8'/%3E%3Ccircle cx='13.4' cy='34.6' r='8'/%3E%3Ccircle cx='13.4' cy='13.4' r='8'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='13' fill='%23F6C8D8'/%3E%3Cpath d='M24 16c-3-2-8-1-8 4 0 4 2 6 2 9 1 4 2 5 3 5 2 0 2-4 3-4s1 4 3 4c1 0 2-1 3-5 0-3 2-5 2-9 0-5-5-6-8-4z' fill='%23fff' stroke='%237052A5' stroke-width='1.6'/%3E%3C/svg%3E">
 
@@ -24,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@1,9..144,400&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
 
-  <link rel="preload" as="image" href="assets/img/menina-laser-1600.jpg">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/menina-laser-800.webp 800w, assets/img/menina-laser-1600.webp 1087w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="assets/sites-incriveis.css">
   <link rel="stylesheet" href="assets/site.css">
 
@@ -34,7 +38,10 @@
     "@type": "Dentist",
     "name": "Odontopediatria Afetiva Palhoça",
     "description": "Odontopediatria com afeto, paciência e respeito. Prevenção, ortodontia e sedações.",
+    "url": "https://odontologiaafetiva.vercel.app/",
+    "image": "https://odontologiaafetiva.vercel.app/assets/img/og-compartilhar.jpg",
     "telephone": "+55-48-99157-8653",
+    "medicalSpecialty": "Pediatric",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Avenida Atílio Pedro Pagani, 115, sala 1201, Pagani",
@@ -43,7 +50,8 @@
       "postalCode": "88132-149",
       "addressCountry": "BR"
     },
-    "sameAs": ["https://www.instagram.com/palhoca.odontopediatriafetiva/"]
+    "sameAs": ["https://www.instagram.com/palhoca.odontopediatriafetiva/", "https://odontopediatriaafetiva.com.br/"],
+    "parentOrganization": { "@type": "Organization", "name": "Odontopediatria Afetiva", "url": "https://odontopediatriaafetiva.com.br/" }
   }
   </script>
 </head>
@@ -91,8 +99,8 @@
       </a>
       <nav class="nav" aria-label="Principal">
         <a href="#clinica">A clínica</a>
-        <a href="#jeito">Nosso jeito</a>
         <a href="#cuidados">Cuidados</a>
+        <a href="#avaliacoes">Avaliações</a>
         <a href="#galeria">Galeria</a>
         <a href="#duvidas">Dúvidas</a>
         <a href="#contato">Contato</a>
@@ -110,8 +118,8 @@
     <button class="menu-fechar" type="button" aria-label="Fechar menu"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
     <nav aria-label="Menu">
       <a href="#clinica">A clínica</a>
-      <a href="#jeito">Nosso jeito</a>
       <a href="#cuidados">Cuidados</a>
+      <a href="#avaliacoes">Avaliações</a>
       <a href="#galeria">Galeria</a>
       <a href="#duvidas">Dúvidas</a>
       <a href="#contato">Contato</a>
@@ -127,8 +135,12 @@
       <h1 id="hero-titulo" class="sr-only">Pequenos sorrisos, grandes histórias.</h1>
       <div class="hero-palco">
         <div class="hero-foto">
-          <img src="assets/img/menina-laser-1600.jpg" width="1087" height="1446" fetchpriority="high"
-               alt="Menina sorrindo com óculos de proteção, abraçada a uma pelúcia, durante atendimento odontológico.">
+          <picture>
+            <source type="image/webp" srcset="assets/img/menina-laser-800.webp 800w, assets/img/menina-laser-1600.webp 1087w" sizes="100vw">
+            <img src="assets/img/menina-laser-1600.jpg" srcset="assets/img/menina-laser-800.jpg 800w, assets/img/menina-laser-1600.jpg 1087w" sizes="100vw"
+                 width="1087" height="1446" fetchpriority="high" decoding="async"
+                 alt="Menina sorrindo com óculos de proteção, abraçada a uma pelúcia, durante atendimento odontológico.">
+          </picture>
         </div>
         <div class="hero-sombra" aria-hidden="true"></div>
 
@@ -148,6 +160,9 @@
             <a class="botao botao-roxo magnetico" href="#agendar"><span>Agendar uma consulta</span><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></a>
             <a class="botao botao-linha magnetico" href="#clinica"><span>Conheça nossa clínica</span></a>
           </div>
+          <a class="ha-nota entra" style="--d:1.3s" href="#avaliacoes" aria-label="Nota 5,0 no Google, com mais de 340 avaliações. Ver avaliações.">
+            <span class="estrelas" aria-hidden="true">★★★★★</span><strong>5,0 no Google</strong><span>mais de 340 avaliações</span>
+          </a>
         </div>
 
         <!-- faixas de legenda sobre a foto -->
@@ -230,7 +245,7 @@
 
       <div class="pilha">
         <article class="cartao-pilha cp-lavanda" style="--i:0">
-          <figure><img src="assets/img/consulta-menino-800.jpg" width="800" height="800" loading="lazy" alt="Menino na cadeira odontológica lilás sendo atendido por uma profissional."></figure>
+          <figure><picture><source type="image/webp" srcset="assets/img/consulta-menino-800.webp"><img src="assets/img/consulta-menino-800.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Menino na cadeira odontológica lilás sendo atendido por uma profissional."></picture></figure>
           <div class="cp-texto">
             <span class="cp-num">01</span>
             <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M25 30S13 23 13 15.5C13 12 15.6 10 18.3 10c2 0 3.6 1.2 4.4 2.7.8-1.5 2.4-2.7 4.4-2.7 2.7 0 5.3 2 5.3 5.5C32.4 23 25 30 25 30z"/><path d="M6 32c4 0 7 2 10 4h8c2 0 2 3 0 3h-6M16 41h14l12-7c2-1 0-4-2-3l-9 4"/></svg>
@@ -239,7 +254,7 @@
           </div>
         </article>
         <article class="cartao-pilha cp-rosa" style="--i:1">
-          <figure><img src="assets/img/menina-laser-800.jpg" width="800" height="1064" loading="lazy" alt="Menina de blusa rosa sorrindo durante atendimento, segurando uma pelúcia."></figure>
+          <figure><picture><source type="image/webp" srcset="assets/img/menina-laser-800.webp"><img src="assets/img/menina-laser-800.jpg" width="800" height="1064" loading="lazy" decoding="async" alt="Menina de blusa rosa sorrindo durante atendimento, segurando uma pelúcia."></picture></figure>
           <div class="cp-texto">
             <span class="cp-num">02</span>
             <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V11z"/><path d="M24 17c-2-1.5-6-1-6 2.5 0 3 1.5 4.5 1.5 7 .5 3 1.5 4 2.3 4 1.4 0 1.4-3 2.2-3s.8 3 2.2 3c.8 0 1.8-1 2.3-4 0-2.5 1.5-4 1.5-7 0-3.5-4-4-6-2.5z"/></svg>
@@ -248,7 +263,7 @@
           </div>
         </article>
         <article class="cartao-pilha cp-amarelo" style="--i:2">
-          <figure><img src="assets/img/consultorio-lilas-800.jpg" width="800" height="450" loading="lazy" alt="Imagem ilustrativa de consultório infantil lilás com pelúcias de dente e estrela."><figcaption>Imagem ilustrativa</figcaption></figure>
+          <figure><picture><source type="image/webp" srcset="assets/img/consultorio-lilas-800.webp"><img src="assets/img/consultorio-lilas-800.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Imagem ilustrativa de consultório infantil lilás com pelúcias de dente e estrela."></picture><figcaption>Imagem ilustrativa</figcaption></figure>
           <div class="cp-texto">
             <span class="cp-num">03</span>
             <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 15v24"/><path d="M33 4l1.4 2.9 3.2.5-2.3 2.2.5 3.2L33 11.3l-2.8 1.5.5-3.2-2.3-2.2 3.2-.5z"/></svg>
@@ -263,10 +278,13 @@
     <section class="exp" id="experiencia" data-fx-fixa data-fx-altura="4.5" data-cena="exp" aria-labelledby="exp-titulo">
       <div class="fx-palco">
         <div class="exp-moldura">
-          <img src="assets/img/sorrisos-carinho-1600.jpg"
-               srcset="assets/img/sorrisos-carinho-800.jpg 800w, assets/img/sorrisos-carinho-1600.jpg 1600w"
-               sizes="100vw" width="1600" height="900" loading="lazy"
-               alt="Imagem ilustrativa: menina sorridente fazendo sinal de positivo ao lado de uma profissional de jaleco lilás, abraçando uma pelúcia de dente.">
+          <picture>
+            <source type="image/webp" srcset="assets/img/sorrisos-carinho-800.webp 800w, assets/img/sorrisos-carinho-1600.webp 1600w" sizes="100vw">
+            <img src="assets/img/sorrisos-carinho-1600.jpg"
+                 srcset="assets/img/sorrisos-carinho-800.jpg 800w, assets/img/sorrisos-carinho-1600.jpg 1600w"
+                 sizes="100vw" width="1600" height="900" loading="lazy" decoding="async"
+                 alt="Imagem ilustrativa: menina sorridente fazendo sinal de positivo ao lado de uma profissional de jaleco lilás, abraçando uma pelúcia de dente.">
+          </picture>
           <span class="exp-aviso">Imagem ilustrativa</span>
         </div>
         <svg class="e-deco e-longe e1" data-fx-y="80,-120" aria-hidden="true"><use href="#i-brilho"/></svg>
@@ -389,25 +407,25 @@
     <section class="galeria" id="galeria" aria-labelledby="galeria-titulo">
       <header class="galeria-cab">
         <h2 id="galeria-titulo" data-fx="subir">Pequenos momentos, <em>muito cuidado.</em></h2>
-        <p data-fx="surgir" data-fx-atraso="120">Toque em uma foto para ampliar.</p>
+        <p data-fx="surgir" data-fx-atraso="120">Clique ou toque em uma foto para ampliar.</p>
       </header>
       <div class="grade">
-        <button class="g-item g-a revelar" type="button" data-legenda="Atendimento com cuidado e proteção, no tempo da criança.">
-          <span class="g-par" data-fx-paralaxe="0.05"><img src="assets/img/menina-laser-800.jpg" data-grande="assets/img/menina-laser-1600.jpg" width="800" height="1064" loading="lazy" alt="Menina com óculos de proteção sorrindo durante atendimento, segurando uma pelúcia rosa."></span>
+        <button class="g-item g-a revelar" type="button" aria-label="Ampliar foto: menina sorrindo durante atendimento" data-legenda="Atendimento com cuidado e proteção, no tempo da criança.">
+          <span class="g-par" data-fx-paralaxe="0.05"><picture><source type="image/webp" srcset="assets/img/menina-laser-800.webp"><img src="assets/img/menina-laser-800.jpg" data-grande="assets/img/menina-laser-1600.webp" width="800" height="1064" loading="lazy" decoding="async" alt="Menina com óculos de proteção sorrindo durante atendimento, segurando uma pelúcia rosa."></picture></span>
         </button>
-        <button class="g-item g-b revelar" type="button" data-legenda="Imagem ilustrativa.">
-          <span class="g-par" data-fx-paralaxe="-0.04"><img src="assets/img/sorrisos-carinho-800.jpg" data-grande="assets/img/sorrisos-carinho-1600.jpg" width="800" height="450" loading="lazy" alt="Imagem ilustrativa de menina fazendo sinal de positivo ao lado de uma profissional."></span>
+        <button class="g-item g-b revelar" type="button" aria-label="Ampliar imagem ilustrativa: menina e profissional fazendo sinal de positivo" data-legenda="Imagem ilustrativa.">
+          <span class="g-par" data-fx-paralaxe="-0.04"><picture><source type="image/webp" srcset="assets/img/sorrisos-carinho-800.webp"><img src="assets/img/sorrisos-carinho-800.jpg" data-grande="assets/img/sorrisos-carinho-1600.webp" width="800" height="450" loading="lazy" decoding="async" alt="Imagem ilustrativa de menina fazendo sinal de positivo ao lado de uma profissional."></picture></span>
           <span class="g-tag">Ilustrativa</span>
         </button>
         <div class="g-item g-c g-frase revelar">
           <svg aria-hidden="true"><use href="#i-coracao"/></svg>
           <p>Afeto,<br>paciência,<br><em>respeito.</em></p>
         </div>
-        <button class="g-item g-d revelar" type="button" data-legenda="Cada etapa explicada e acompanhada de perto.">
-          <span class="g-par" data-fx-paralaxe="0.07"><img src="assets/img/consulta-menino-800.jpg" data-grande="assets/img/consulta-menino-1600.jpg" width="800" height="800" loading="lazy" alt="Vista de cima de um menino na cadeira lilás sendo atendido por uma profissional."></span>
+        <button class="g-item g-d revelar" type="button" aria-label="Ampliar foto: menino sendo atendido na cadeira lilás" data-legenda="Cada etapa explicada e acompanhada de perto.">
+          <span class="g-par" data-fx-paralaxe="0.07"><picture><source type="image/webp" srcset="assets/img/consulta-menino-800.webp"><img src="assets/img/consulta-menino-800.jpg" data-grande="assets/img/consulta-menino-1600.webp" width="800" height="800" loading="lazy" decoding="async" alt="Vista de cima de um menino na cadeira lilás sendo atendido por uma profissional."></picture></span>
         </button>
-        <button class="g-item g-e revelar" type="button" data-legenda="Imagem ilustrativa.">
-          <span class="g-par" data-fx-paralaxe="-0.05"><img src="assets/img/consultorio-lilas-800.jpg" data-grande="assets/img/consultorio-lilas-1600.jpg" width="800" height="450" loading="lazy" alt="Imagem ilustrativa de consultório infantil lilás com pelúcias de dente e estrela na cadeira."></span>
+        <button class="g-item g-e revelar" type="button" aria-label="Ampliar imagem ilustrativa: consultório infantil lilás" data-legenda="Imagem ilustrativa.">
+          <span class="g-par" data-fx-paralaxe="-0.05"><picture><source type="image/webp" srcset="assets/img/consultorio-lilas-800.webp"><img src="assets/img/consultorio-lilas-800.jpg" data-grande="assets/img/consultorio-lilas-1600.webp" width="800" height="450" loading="lazy" decoding="async" alt="Imagem ilustrativa de consultório infantil lilás com pelúcias de dente e estrela na cadeira."></picture></span>
           <span class="g-tag">Ilustrativa</span>
         </button>
         <a class="g-item g-f g-insta revelar" href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener">
@@ -432,7 +450,7 @@
         </div>
         <div class="pergunta">
           <h3><button type="button" aria-expanded="false" aria-controls="r2" id="p2">Meu filho tem medo. E se ele chorar?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
-          <div class="resposta" id="r2" role="region" aria-labelledby="p2"><div><p>Chorar faz parte e não é problema. O medo costuma vir do que é desconhecido, por isso a gente apresenta cada coisa antes de usar e respeita o tempo de cada criança.</p></div></div>
+          <div class="resposta" id="r2" role="region" aria-labelledby="p2"><div><p>Chorar faz parte e não é problema. O medo costuma vir do que é desconhecido, por isso a equipe respeita o tempo de cada criança, com paciência e sem pressa.</p></div></div>
         </div>
         <div class="pergunta">
           <h3><button type="button" aria-expanded="false" aria-controls="r3" id="p3">Como preparo meu filho para a consulta?<svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button></h3>
@@ -449,30 +467,87 @@
       </div>
     </section>
 
-    <!-- ============ EQUIPE (desligada até chegarem os dados reais) ============
-         Para ligar: remova o atributo hidden e preencha foto, nome, CRO/SC e apresentação. -->
-    <section class="equipe" id="equipe" aria-labelledby="equipe-titulo" hidden>
-      <div class="equipe-cab">
-        <p class="rotulo">Conheça a equipe</p>
-        <h2 id="equipe-titulo">Quem recebe <em>seu filho.</em></h2>
-      </div>
-      <article class="perfil">
-        <div class="perfil-retrato"><!-- <img src="assets/img/NOME.jpg" alt="..."> --></div>
-        <div class="perfil-texto">
-          <h3>Nome da profissional</h3>
-          <p class="perfil-cargo">Odontopediatra · CRO/SC ______</p>
-          <p>Breve apresentação enviada pela clínica.</p>
+    <!-- ============ EQUIPE ============
+         Fonte: odontopediatriaafetiva.com.br (seção "Nossa equipe de especialistas"), consultado em 29/11/2026:
+         "Dra. Morgana · Odontopediatra · Unidade Palhoça". Sobrenome, CRO/SC, formação e foto ainda não confirmados.
+         Quando a clínica enviar: troque o monograma por <img src="assets/img/dra-morgana.webp" alt="..."> e
+         acrescente CRO e formação em .perfil-cargo. -->
+    <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
+      <div class="equipe-in">
+        <div class="perfil-retrato" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#E9DFF8"/><circle cx="100" cy="100" r="74" fill="#FFFCFA"/><text x="100" y="128" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="84" fill="#7052A5">M</text></svg>
+          <svg class="pr-estrela" viewBox="0 0 48 48"><use href="#i-estrela"/></svg>
+          <svg class="pr-coracao" viewBox="0 0 48 48"><use href="#i-coracao"/></svg>
         </div>
-      </article>
+        <div class="equipe-texto">
+          <p class="rotulo" data-fx="surgir">Quem cuida</p>
+          <h2 id="equipe-titulo" data-fx="subir">Quem recebe <em>seu filho.</em></h2>
+          <div class="perfil" data-fx="surgir" data-fx-atraso="150">
+            <h3>Dra. Morgana</h3>
+            <p class="perfil-cargo">Odontopediatra · Unidade Palhoça</p>
+          </div>
+          <p class="equipe-rede" data-fx="surgir" data-fx-atraso="250">A unidade Palhoça faz parte da rede <a href="https://odontopediatriaafetiva.com.br/" target="_blank" rel="noopener">Odontopediatria Afetiva</a>, presente também em Florianópolis, Blumenau, Itajaí e Guarapari (ES).</p>
+        </div>
+      </div>
     </section>
 
-    <!-- ============ DEPOIMENTOS (desligados até chegarem relatos reais e autorizados) ============
-         Para ligar: remova o atributo hidden e substitua os cartões por depoimentos reais, com fonte. -->
-    <section class="depo" id="depoimentos" aria-labelledby="depo-titulo" hidden>
-      <div class="depo-cab"><h2 id="depo-titulo">O que as famílias <em>contam.</em></h2></div>
-      <div class="depo-trilho">
-        <figure class="depo-cartao"><blockquote>Depoimento real, com autorização.</blockquote><figcaption><strong>Nome</strong><span>Fonte</span></figcaption></figure>
+    <!-- ============ AVALIAÇÕES NO GOOGLE ============
+         Fonte: perfil oficial no Google Maps, consultado em 29/11/2026: nota 5,0 com 344 avaliações.
+         Os cartões resumem TEMAS recorrentes (contagens de termos exibidas pelo próprio Google) e não
+         reproduzem comentários. Para publicar depoimentos literais, peça autorização aos autores e
+         use cartões com nome, texto exato e link para a avaliação. -->
+    <section class="avaliacoes" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
+      <div class="av-cab">
+        <div class="av-nota" data-fx="crescer">
+          <p class="av-numero">5,0</p>
+          <p class="av-estrelas" aria-hidden="true">★★★★★</p>
+          <p class="av-total">mais de 340 avaliações no Google</p>
+          <p class="av-fonte">Perfil oficial da unidade, consultado em novembro de 2026.</p>
+        </div>
+        <div class="av-titulo">
+          <p class="rotulo" data-fx="surgir">Avaliações no Google</p>
+          <h2 id="avaliacoes-titulo" data-fx="subir">O que as famílias <em>mais destacam.</em></h2>
+          <p data-fx="surgir" data-fx-atraso="120">Os temas que mais se repetem nas avaliações públicas da clínica.</p>
+          <div class="av-controles">
+            <button class="redondo" type="button" data-av="-1" aria-label="Tema anterior"><svg class="ic" aria-hidden="true"><use href="#i-esq"/></svg></button>
+            <button class="redondo" type="button" data-av="1" aria-label="Próximo tema"><svg class="ic" aria-hidden="true"><use href="#i-dir"/></svg></button>
+          </div>
+        </div>
       </div>
+
+      <div class="av-trilho" tabindex="0" role="region" aria-label="Temas das avaliações (role para o lado)">
+        <article class="av-cartao">
+          <svg class="av-icone" aria-hidden="true"><use href="#i-coracao"/></svg>
+          <h3>Carinho</h3>
+          <p>Uma das palavras que mais aparecem: as famílias contam que os filhos são recebidos com carinho.</p>
+          <span class="av-meta">Termo presente em 23 avaliações</span>
+        </article>
+        <article class="av-cartao">
+          <svg class="av-icone" aria-hidden="true"><use href="#i-brilho"/></svg>
+          <h3>Atenção</h3>
+          <p>Pais destacam a atenção da equipe e as explicações claras, com espaço para tirar todas as dúvidas.</p>
+          <span class="av-meta">Termo presente em 17 avaliações</span>
+        </article>
+        <article class="av-cartao">
+          <svg class="av-icone" aria-hidden="true"><use href="#i-estrela"/></svg>
+          <h3>Paciência</h3>
+          <p>A paciência com cada criança, inclusive com quem chega com receio, aparece com frequência.</p>
+          <span class="av-meta">Termo presente em 13 avaliações</span>
+        </article>
+        <article class="av-cartao">
+          <svg class="av-icone" aria-hidden="true"><use href="#i-dente"/></svg>
+          <h3>Ambiente</h3>
+          <p>O consultório é descrito como acolhedor e pensado para as crianças se sentirem à vontade.</p>
+          <span class="av-meta">Tema recorrente nas avaliações</span>
+        </article>
+        <a class="av-cartao av-google" href="https://www.google.com/maps/search/?api=1&amp;query=Odontopediatria%20Afetiva%20Palho%C3%A7a" target="_blank" rel="noopener">
+          <span class="av-numero-p">5,0 ★</span>
+          <h3>Leia as avaliações completas</h3>
+          <p>Veja os relatos das famílias direto no perfil oficial do Google.</p>
+          <span class="av-link">Abrir no Google <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span>
+        </a>
+      </div>
+      <div class="av-pontos" aria-hidden="true"></div>
     </section>
 
     <!-- ============ 10 · AGENDAR (formulário que abre o WhatsApp) ============ -->
@@ -539,6 +614,7 @@
           <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
           <span>Avenida Atílio Pedro Pagani, 115, sala 1201<br>Pagani, Palhoça, SC<br>CEP 88132-149</span>
         </address>
+        <p class="local-estacionamento" data-fx="surgir" data-fx-atraso="160"><strong>Estacionamento:</strong> rotativo no Giassi do Shopping Via Catarina, em frente ao prédio.</p>
         <div class="local-acoes" data-fx="surgir" data-fx-atraso="220">
           <a class="botao botao-roxo magnetico" href="https://www.google.com/maps/dir/?api=1&amp;destination=Avenida%20At%C3%ADlio%20Pedro%20Pagani%2C%20115%2C%20Pagani%2C%20Palho%C3%A7a%20SC%2C%2088132-149" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-rota"/></svg><span>Como chegar</span></a>
           <a class="botao botao-linha magnetico" data-whats data-msg="Olá! Gostaria de agendar uma consulta para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>(48) 99157-8653</span></a>
@@ -563,7 +639,7 @@
         <p class="rodape-frase">Transformamos medos em <em>sorrisos.</em></p>
       </div>
       <nav class="rodape-nav" aria-label="Rodapé">
-        <a href="#clinica">A clínica</a><a href="#cuidados">Cuidados</a><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a><a href="#agendar">Agendar</a>
+        <a href="#clinica">A clínica</a><a href="#cuidados">Cuidados</a><a href="#galeria">Galeria</a><a href="#avaliacoes">Avaliações</a><a href="#duvidas">Dúvidas</a><a href="#agendar">Agendar</a>
       </nav>
       <div class="rodape-contato">
         <a data-whats data-msg="Olá! Gostaria de agendar uma consulta para meu filho(a)." href="https://wa.me/5548991578653" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>(48) 99157-8653</a>
@@ -573,7 +649,7 @@
     </div>
     <p class="rodape-gigante" aria-hidden="true"><span>Afetiva</span></p>
     <div class="rodape-base">
-      <p>© <span data-ano>2026</span> Odontopediatria Afetiva Palhoça.</p>
+      <p>© <span data-ano>2026</span> Odontopediatria Afetiva Palhoça. Unidade da rede <a href="https://odontopediatriaafetiva.com.br/" target="_blank" rel="noopener">Odontopediatria Afetiva</a>.</p>
       <p>Algumas imagens deste site são ilustrativas e estão sinalizadas.</p>
     </div>
   </footer>
