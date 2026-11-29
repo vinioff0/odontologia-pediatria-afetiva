@@ -177,6 +177,7 @@
     setVar(hero, "--abre", 1 - suave(faixa(p, 0.015, 0.11)));
     setVar(hero, "--m", 1 + 110 * Math.pow(mergulho, 2.6), 3);
     setVar(hero, "--masc", 1 - faixa(p, 0.37, 0.42));
+    setVar(hero, "--veu", 0.82 * (1 - suave(faixa(p, 0.06, 0.3))));
     var zoom = 1.32 - 0.32 * (1 - Math.pow(1 - mergulho, 2)) + 0.08 * faixa(p, 0.42, 1);
     setVar(hero, "--z", zoom);
     var b1 = banda(p, 0.44, 0.63), b2 = banda(p, 0.64, 0.81);

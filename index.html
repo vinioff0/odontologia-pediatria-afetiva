@@ -142,6 +142,7 @@
                  alt="Menina sorrindo com óculos de proteção, abraçada a uma pelúcia, durante atendimento odontológico.">
           </picture>
         </div>
+        <div class="hero-veu" aria-hidden="true"></div>
         <div class="hero-sombra" aria-hidden="true"></div>
 
         <!-- máscara: o branco cobre a tela e as letras deixam a foto aparecer -->
@@ -263,7 +264,22 @@
           </div>
         </article>
         <article class="cartao-pilha cp-amarelo" style="--i:2">
-          <figure><picture><source type="image/webp" srcset="assets/img/consultorio-lilas-800.webp"><img src="assets/img/consultorio-lilas-800.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Imagem ilustrativa de consultório infantil lilás com pelúcias de dente e estrela."></picture><figcaption>Imagem ilustrativa</figcaption></figure>
+          <figure class="cp-arte" aria-hidden="true">
+            <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="400" fill="#F6E7A8"/>
+              <circle cx="320" cy="70" r="120" fill="#FBF1C8"/>
+              <circle cx="60" cy="350" r="90" fill="#F6C8D8" opacity=".55"/>
+              <path d="M70 250c40-18 80-18 130 6 50-24 90-24 130-6v70c-40-16-80-16-130 8-50-24-90-24-130-8z" fill="#fff" stroke="#7052A5" stroke-width="6" stroke-linejoin="round"/>
+              <path d="M200 256v74" stroke="#7052A5" stroke-width="6"/>
+              <path d="M200 92c-22-16-66-14-68 30-2 28 12 40 16 66 4 26 10 38 20 38 13 0 13-28 32-28s19 28 32 28c10 0 16-12 20-38 4-26 18-38 16-66-2-44-46-46-68-30z" fill="#fff" stroke="#7052A5" stroke-width="6" stroke-linejoin="round"/>
+              <path d="M174 150q5-7 10 0M216 150q5-7 10 0" fill="none" stroke="#383342" stroke-width="5" stroke-linecap="round"/>
+              <path d="M180 172q20 18 40 0" fill="none" stroke="#383342" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="166" cy="168" rx="9" ry="5" fill="#F6C8D8"/><ellipse cx="234" cy="168" rx="9" ry="5" fill="#F6C8D8"/>
+              <g transform="rotate(-28 300 190)"><rect x="262" y="182" width="96" height="14" rx="7" fill="#A88BDF"/><rect x="236" y="176" width="34" height="26" rx="8" fill="#7052A5"/><g fill="#fff"><rect x="239" y="164" width="5" height="14" rx="2"/><rect x="247" y="162" width="5" height="16" rx="2"/><rect x="255" y="164" width="5" height="14" rx="2"/><rect x="263" y="162" width="5" height="16" rx="2"/></g></g>
+              <path d="M96 96l6 14 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2z" fill="#fff"/>
+              <path d="M330 280l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#7052A5"/>
+            </svg>
+          </figure>
           <div class="cp-texto">
             <span class="cp-num">03</span>
             <svg class="cp-icone" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14c6-3 12-3 18 1 6-4 12-4 18-1v24c-6-3-12-3-18 1-6-4-12-4-18-1z"/><path d="M24 15v24"/><path d="M33 4l1.4 2.9 3.2.5-2.3 2.2.5 3.2L33 11.3l-2.8 1.5.5-3.2-2.3-2.2 3.2-.5z"/></svg>
@@ -279,13 +295,12 @@
       <div class="fx-palco">
         <div class="exp-moldura">
           <picture>
-            <source type="image/webp" srcset="assets/img/sorrisos-carinho-800.webp 800w, assets/img/sorrisos-carinho-1600.webp 1600w" sizes="100vw">
-            <img src="assets/img/sorrisos-carinho-1600.jpg"
-                 srcset="assets/img/sorrisos-carinho-800.jpg 800w, assets/img/sorrisos-carinho-1600.jpg 1600w"
-                 sizes="100vw" width="1600" height="900" loading="lazy" decoding="async"
-                 alt="Imagem ilustrativa: menina sorridente fazendo sinal de positivo ao lado de uma profissional de jaleco lilás, abraçando uma pelúcia de dente.">
+            <source type="image/webp" srcset="assets/img/consulta-menino-800.webp 800w, assets/img/consulta-menino-1600.webp 1254w" sizes="100vw">
+            <img src="assets/img/consulta-menino-1600.jpg"
+                 srcset="assets/img/consulta-menino-800.jpg 800w, assets/img/consulta-menino-1600.jpg 1254w"
+                 sizes="100vw" width="1254" height="1254" loading="lazy" decoding="async"
+                 alt="Menino deitado na cadeira odontológica lilás, atendido de perto por uma profissional de jaleco lilás.">
           </picture>
-          <span class="exp-aviso">Imagem ilustrativa</span>
         </div>
         <svg class="e-deco e-longe e1" data-fx-y="80,-120" aria-hidden="true"><use href="#i-brilho"/></svg>
         <svg class="e-deco e-longe e2" data-fx-y="120,-60" aria-hidden="true"><use href="#i-estrela"/></svg>
@@ -367,9 +382,7 @@
           <div class="trilho" data-fx="trilho">
             <article class="tc tc-intro">
               <h2 id="cuidados-titulo">O que fazemos pelo <em>sorriso</em> do seu filho.</h2>
-              <p>Cada criança é avaliada de forma individual. A equipe orienta a família sobre o cuidado mais adequado.</p>
-              <span class="tc-dica" aria-hidden="true">Continue rolando <svg class="ic"><use href="#i-seta"/></svg></span>
-            </article>
+              <p>Cada criança é avaliada de forma individual. A equipe orienta a família sobre o cuidado mais adequado.</p>            </article>
             <article class="tc tc-servico s-amarelo">
               <span class="tc-num">01</span>
               <svg class="tc-arte" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8l18 7v13c0 12-8 21-18 26-10-5-18-14-18-26V15z" fill="#fff"/><path d="M32 23c-2.6-2-8-1.4-8 3.4 0 4 2 6 2 9.4.7 4 2 5.4 3 5.4 1.9 0 1.9-4 3-4s1.1 4 3 4c1 0 2.3-1.4 3-5.4 0-3.4 2-5.4 2-9.4 0-4.8-5.4-5.4-8-3.4z" fill="#E9DFF8"/><path d="M48 6l1.2 3 3 1.2-3 1.2L48 14.4 46.8 11.4l-3-1.2 3-1.2z" fill="#7052A5"/></svg>
@@ -413,10 +426,11 @@
         <button class="g-item g-a revelar" type="button" aria-label="Ampliar foto: menina sorrindo durante atendimento" data-legenda="Atendimento com cuidado e proteção, no tempo da criança.">
           <span class="g-par" data-fx-paralaxe="0.05"><picture><source type="image/webp" srcset="assets/img/menina-laser-800.webp"><img src="assets/img/menina-laser-800.jpg" data-grande="assets/img/menina-laser-1600.webp" width="800" height="1064" loading="lazy" decoding="async" alt="Menina com óculos de proteção sorrindo durante atendimento, segurando uma pelúcia rosa."></picture></span>
         </button>
-        <button class="g-item g-b revelar" type="button" aria-label="Ampliar imagem ilustrativa: menina e profissional fazendo sinal de positivo" data-legenda="Imagem ilustrativa.">
-          <span class="g-par" data-fx-paralaxe="-0.04"><picture><source type="image/webp" srcset="assets/img/sorrisos-carinho-800.webp"><img src="assets/img/sorrisos-carinho-800.jpg" data-grande="assets/img/sorrisos-carinho-1600.webp" width="800" height="450" loading="lazy" decoding="async" alt="Imagem ilustrativa de menina fazendo sinal de positivo ao lado de uma profissional."></picture></span>
-          <span class="g-tag">Ilustrativa</span>
-        </button>
+        <div class="g-item g-b g-citacao revelar">
+          <svg class="g-citacao-dente" aria-hidden="true"><use href="#i-dente"/></svg>
+          <p>Transformamos medos em <em>sorrisos.</em></p>
+          <span class="g-citacao-fonte">@palhoca.odontopediatriafetiva</span>
+        </div>
         <div class="g-item g-c g-frase revelar">
           <svg aria-hidden="true"><use href="#i-coracao"/></svg>
           <p>Afeto,<br>paciência,<br><em>respeito.</em></p>
@@ -424,10 +438,11 @@
         <button class="g-item g-d revelar" type="button" aria-label="Ampliar foto: menino sendo atendido na cadeira lilás" data-legenda="Cada etapa explicada e acompanhada de perto.">
           <span class="g-par" data-fx-paralaxe="0.07"><picture><source type="image/webp" srcset="assets/img/consulta-menino-800.webp"><img src="assets/img/consulta-menino-800.jpg" data-grande="assets/img/consulta-menino-1600.webp" width="800" height="800" loading="lazy" decoding="async" alt="Vista de cima de um menino na cadeira lilás sendo atendido por uma profissional."></picture></span>
         </button>
-        <button class="g-item g-e revelar" type="button" aria-label="Ampliar imagem ilustrativa: consultório infantil lilás" data-legenda="Imagem ilustrativa.">
-          <span class="g-par" data-fx-paralaxe="-0.05"><picture><source type="image/webp" srcset="assets/img/consultorio-lilas-800.webp"><img src="assets/img/consultorio-lilas-800.jpg" data-grande="assets/img/consultorio-lilas-1600.webp" width="800" height="450" loading="lazy" decoding="async" alt="Imagem ilustrativa de consultório infantil lilás com pelúcias de dente e estrela na cadeira."></picture></span>
-          <span class="g-tag">Ilustrativa</span>
-        </button>
+        <a class="g-item g-e g-nota revelar" href="#avaliacoes">
+          <span class="g-nota-num">5,0</span>
+          <span class="g-nota-txt"><span class="estrelas" aria-hidden="true">★★★★★</span><strong>no Google</strong>mais de 340 avaliações de famílias</span>
+          <span class="g-nota-link">Ver o que as famílias destacam <svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></span>
+        </a>
         <a class="g-item g-f g-insta revelar" href="https://www.instagram.com/palhoca.odontopediatriafetiva/" target="_blank" rel="noopener">
           <svg class="g-insta-dente" aria-hidden="true"><use href="#i-dente"/></svg>
           <span class="g-insta-txt">Mais momentos no Instagram</span>
@@ -650,7 +665,6 @@
     <p class="rodape-gigante" aria-hidden="true"><span>Afetiva</span></p>
     <div class="rodape-base">
       <p>© <span data-ano>2026</span> Odontopediatria Afetiva Palhoça. Unidade da rede <a href="https://odontopediatriaafetiva.com.br/" target="_blank" rel="noopener">Odontopediatria Afetiva</a>.</p>
-      <p>Algumas imagens deste site são ilustrativas e estão sinalizadas.</p>
     </div>
   </footer>
 

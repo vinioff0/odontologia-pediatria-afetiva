@@ -22,6 +22,11 @@ Troque `https://odontologiaafetiva.vercel.app` pelo novo endereço em: `index.ht
 - Site da rede (odontopediatriaafetiva.com.br): Dra. Morgana, odontopediatra da unidade Palhoça; endereço, telefone e estacionamento.
 - Google Maps (perfil "Odontopediatria Afetiva - Palhoça"): nota 5,0 com 344 avaliações; termos mais citados nas avaliações.
 
+## Imagens
+O site usa somente as duas fotos reais fornecidas (menina com laser e menino na cadeira) e ilustrações em SVG.
+As imagens geradas por IA foram retiradas da pasta publicada (estão em `imagens-ia-nao-publicar/`, fora do site)
+para não serem confundidas com registros reais da clínica. Fotos oficiais novas podem entrar na galeria e no pico.
+
 ## Pendências de conteúdo (dependem da clínica)
 - Logotipo oficial (hoje há uma marca provisória em SVG).
 - Dra. Morgana: sobrenome, CRO/SC, formação e foto autorizada.
